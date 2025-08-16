@@ -7,7 +7,7 @@ client = OpenAI(
     api_key=st.secrets["OPENROUTER_API_KEY"],
 )
 
-st.title("🤖 Interactive AI Chatbot using DeepSeek and Streamlit (DeepSeek r1)")
+st.title("🤖 AI Chatbot using DeepSeek and Streamlit (DeepSeek r1)")
 st.text("This is a Streamlit-based chatbot powered by DeepSeek models via OpenRouter. It provides a clean chat interface where users can type queries and get AI-generated responses in real time.")
 
 # Keep conversation history

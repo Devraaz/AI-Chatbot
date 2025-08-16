@@ -71,13 +71,13 @@ This project provides a clean chat interface where users can interact with DeepS
 
 ## 🔗 Live Demo
 
-👉 [Click here to try it out on Streamlit](https://devraaz-handwritten-digit-classifier.streamlit.app/)
+👉 [Click here to try it out on Streamlit](https://devraaz-ai-chatbot.streamlit.app/)
 
 ---
 
 ## 💻 GitHub Repo
 
-🔗 [View Full Source Code on GitHub](https://github.com/Devraaz/Handwritten-Digit-Classifier)
+🔗 [View Full Source Code on GitHub](https://github.com/Devraaz/AI-Chatbot)
 
 ## 🙋‍♂️ Author
 
